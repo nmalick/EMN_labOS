@@ -59,6 +59,9 @@ evidence. Writing style: `VOICE.md`. Session rules: `WORKING-RULES.md` (in `nmal
   shown twice" was two legs of a tie).
 - Offer a supplemental option when the owner's idea is right but a cheaper or sturdier way exists.
 - Keep two numbers that look alike apart, and say which is which (10 channels vs a 12-per-run cap).
+- Check a new rule against decisions already settled (the board's decisions, earlier decision logs)
+  and point out a clash before building on it (worked example, round 4: a one-week window against a
+  settled 14 days back).
 
 ## Evidence labels
 Put one on every fact: **verified** (checked this session), **code** (`file:line`), **search
@@ -69,6 +72,9 @@ summary** (web search, page not opened), **inferred** (worked out, not measured)
 ## Iterate
 - Each round opens with what changed since the last one.
 - Keep a short Settled / Open list.
+- When a later answer changes the premise of an earlier one, say so and ask the earlier question again
+  (worked example, round 4: "3 h wait, 3 tries" lost its reason once reading uploads made every check
+  free).
 - Add each round to the decision log as it happens.
 - When a round shows a step this file is missing, add it here and sync the copies.
 
@@ -165,7 +171,29 @@ file is public in `nmalick/EMN_labOS`, so the detail lives in each repo's own de
   - Predictions are deleted after 10 days today.
   - The 180 stored briefings can backfill about 2 weeks of history.
 
-### Round 4: open
+### Round 4: the owner's answers, then questions one by one
+- Settled:
+  - The viewer's country comes from their IP address, read once per visit. Unknown means a YouTube
+    search.
+  - US viewers: the TV plays in the app and the website links straight to the official video.
+    Everyone else gets a YouTube search.
+  - Stored videos are re-checked hourly. A dead one makes the TV player move to the next video, then
+    to YouTube.
+  - The owner-only TV sign-in comes back, with a developer menu to test handing a search to the
+    YouTube app.
+  - Videos come from the official channels' uploads, with no per-game search. Matching runs from full
+    time to 14 days, with no try or per-run limits.
+  - Names in every language come from shared reference files (clubs by country), with an AI model
+    for titles the names miss. Any language is offered, English first.
+  - One team filter for women's, youth and B teams covers news and videos.
+  - Two-leg ties get labels. The game store is built first. Catch-up covers 14 days, with a date
+    picker beyond.
+- Caught:
+  - "3 h wait, 3 tries" lost its reason once reading uploads made every check free.
+  - A one-week window clashed with a settled 14 days back. The owner chose 14.
+  - Highlight types wait for the channel research.
+
+### Round 5: open (highlight types, after the channel research)
 
 ### What made the rounds useful
 - Each proposal was tested against live data (the briefing, the stored snapshots), not only the
