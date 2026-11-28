@@ -1,7 +1,15 @@
 # Voice and comms
 
 Plain, direct, and readable by someone who wasn't in the session. Keep the substance — numbers,
-paths, links — and cut the flourish. Session rules: `WORKING-RULES.md`.
+paths, links — and cut the flourish. Session rules: `WORKING-RULES.md`. Weighing approaches:
+`APPROACHES.md`.
+
+## Keeping copies current
+- This file sits at the root of four repos: `nmalick/EMN_labOS` (canonical), `nmalick/safar`,
+  `nmalick/Qari` and `nmalick/bil-app`. The copies differ from this one only in paths that point
+  back to `EMN_labOS`.
+- A change made in any one of them goes to all four. Commit it where it was made, then open a PR
+  with the same change on each of the other repos, and link the PRs to each other.
 
 ## Everywhere
 - Lead with the takeaway: the result, the decision, or the answer. Context comes after.

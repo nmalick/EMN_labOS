@@ -21,6 +21,7 @@ a public-facing summary that links into `project-os/`.
     ├── history/                 ← <period>.md event log (see history-template)
     ├── plans/                   ← active plans, legacy/ migrations, improvement-backlog.md
     ├── research/
+    ├── decision-logs/approaches/ ← one file per settled approach discussion (APPROACHES.md)
     ├── design/
     ├── ops/                     ← verify.md, ref-map.md, secrets.md, backup.md, releases.md
     ├── analytics/

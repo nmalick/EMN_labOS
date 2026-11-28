@@ -6,7 +6,7 @@ On-demand map of the umbrella. Load this when you need to know where something l
 | Path | Purpose |
 |---|---|
 | `CLAUDE.md` | Lean root context (loads every session — and as the auto-loaded ancestor of every project repo under this directory) |
-| `WORKING-RULES.md` · `VOICE.md` | Session rules and the writing standard, imported by `CLAUDE.md` so they load everywhere |
+| `WORKING-RULES.md` · `VOICE.md` · `APPROACHES.md` | Session rules, the writing standard and how to weigh approaches, imported by `CLAUDE.md` so they load everywhere. `VOICE.md` and `APPROACHES.md` are copied into the project repos; a change to either goes to every copy (see each file) |
 | `DIRECTORY.md` | This index |
 | `README.md` | **Generated** catalog table (do not hand-edit) |
 | `docs/` | **Generated** public pages: `index.html` (catalog) · `ai-ops.html` (AI-operations showcase) · `projects-corpus.json` (machine-readable records + doc index) |
@@ -20,7 +20,7 @@ On-demand map of the umbrella. Load this when you need to know where something l
 | `.github/workflows/ci.yml` | Catalog drift gate + tests + tripwire + doc freshness |
 | `home-claude/` | **Generated** allowlist-synthesized public snapshot of `~/.claude` (restored by bootstrap) |
 | `templates/` | The `doc-kit/` project-os template set + `ops/pr-convention.md` |
-| `claude-output-docs/` | Artifact store: `plans/` `research/` `history/` (incl. the rebuild tracker) |
+| `claude-output-docs/` | Artifact store: `plans/` `research/` `history/` (incl. the rebuild tracker) · `decision-logs/approaches/` (settled approach stories, per `APPROACHES.md`) |
 
 ## Machine-local (gitignored, by design)
 | Path | Purpose |
