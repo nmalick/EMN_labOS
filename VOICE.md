@@ -29,6 +29,23 @@ paths, links — and cut the flourish. Session rules: `WORKING-RULES.md`.
 | Public surfaces (README, `docs/`) | Written for a visitor with no context. One plain line per project. Keep the automation disclaimer, phrased plainly. |
 | Stakeholder or client updates | Takeaway first, numbers and links kept, jargon defined, caveats in one short trailing line. |
 | Code comments | Why, not what. Match the density of the surrounding file. |
+| Artifacts (review pages, reports, boards) | Takeaway first. Tables over paragraphs. Only what the reader needs to judge or decide. Research reports follow the section below. |
+
+## Research reports
+A research task ends with a report the reader can judge before deciding anything.
+- Findings first. Decision questions come after the report, never instead of it, and each points to its evidence.
+- Answer every question that was asked: an answer, an attempt, or how it could be answered.
+- Cover, in order: what was looked into and where · what was found · what was compared · what was done and not done · what is safe to use · what has options to weigh · what to drop · paths forward.
+- Label every fact by how it was obtained:
+
+  | Label | Meaning |
+  |---|---|
+  | Verified | Page or file opened, or computed from data |
+  | Search summary | Read through a search engine; page not opened |
+  | Inferred | Reasoned from verified facts |
+  | From memory | Not researched; pull again before relying on it |
+
+- List every "From memory" and "Search summary" item in one place, with what it takes to pull it again.
 
 ## Do / don't
 | ❌ | ✅ |
