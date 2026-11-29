@@ -8,7 +8,8 @@ description: The project-os doc-kit contract — folder layout, frontmatter fiel
 Full templates: `templates/doc-kit/` in the umbrella repo. Binding rules:
 
 - Layout: root router `CLAUDE.md` + `.claude/` + `project-os/{engineering,product,history,
-  plans,research,design,ops,analytics}` (+`knowledge-base/` where warranted); `DIRECTORY.md`
+  plans,research,design,ops,analytics,decision-logs}` (`decision-logs/approaches/` holds one file
+  per settled approach discussion, per the umbrella's `APPROACHES.md`) (+`knowledge-base/` where warranted); `DIRECTORY.md`
   at `project-os/DIRECTORY.md`. `ALWAYS_ROOT`: README*, LICENSE*, AGENTS.md, all code/config/CI.
 - Frontmatter (flat scalars): `title,type,project,status,owner,created,updated,last_verified,
   verified_against:<sha>,ttl_days,sources:<file:line, comma-joined>,confidence,superseded_by,related`.

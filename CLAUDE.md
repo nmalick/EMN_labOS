@@ -7,6 +7,7 @@ everywhere.
 
 @WORKING-RULES.md
 @VOICE.md
+@APPROACHES.md
 
 ## First, orient
 - **Check [DIRECTORY.md](DIRECTORY.md) first** for where things live.

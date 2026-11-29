@@ -8,6 +8,7 @@ Artifact store for Claude work products. Everything here is hand-written except 
 | `plans/references/` | Durable reference playbooks: patterns and external citations, not project state |
 | `history/` | Records of completed work — what was done, with evidence |
 | `research/` | Research outputs. Empty by design today; its stub says so with evidence |
+| `decision-logs/approaches/` | The full story of each settled approach discussion, per `APPROACHES.md`. Empty today; its stub says so with evidence |
 | `roster.md` | **Generated** by `scripts/gen_roster.py` from `.claude/`, gated in CI — never hand-edit |
 
 Every doc carries frontmatter per `templates/doc-kit/frontmatter-spec.md`, so
