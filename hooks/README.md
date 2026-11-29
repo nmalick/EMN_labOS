@@ -7,7 +7,7 @@ every repository on this machine. The logic here is public; the identifiers it m
 | Hook | Runs on | Checks |
 |---|---|---|
 | `pre-commit` | Every commit | Refuses if `identities.local` is missing or staged. Scans staged blobs for secret-shaped content and, inside this repo only, for identifiers that must not reach a public surface — `.labos-allow` lists the paths that legitimately carry them |
-| `pre-push` | Every push | Verifies the active `gh` account matches the profile, sweeps the author of every outgoing commit, then re-scans the files at the pushed tip. That last sweep is the backstop: merges, rebases and cherry-picks never fire `pre-commit` |
+| `pre-push` | Every push | Verifies the active `gh` account matches the profile, sweeps the author of every outgoing commit (one not yet on `origin` under any ref), then re-scans the files at the pushed tip. That last sweep is the backstop: merges, rebases and cherry-picks never fire `pre-commit` |
 
 The profile is decided per repo from the remote URL and the checkout path. Each profile accepts
 only its own author address and its own GitHub noreply form, never the other's.
