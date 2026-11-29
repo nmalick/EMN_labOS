@@ -72,10 +72,13 @@ status=0
 while read -r local_ref local_sha remote_ref remote_sha; do
   [ -n "$local_sha" ] || continue
   [ "$local_sha" = "$ZERO" ] && continue   # deletion push — nothing outgoing to scan
+  # Outgoing = not yet on origin under any ref. Commits merged in from another branch that is
+  # already on origin (a cloud session's commits on main, say) were published by someone else,
+  # so their authors are not this push's to check — same rule as the new-branch case.
   if [ "$remote_sha" = "$ZERO" ]; then
     range_list="$(git rev-list "$local_sha" --not --remotes=origin 2>/dev/null)"
   else
-    range_list="$(git rev-list "$remote_sha..$local_sha" 2>/dev/null)"
+    range_list="$(git rev-list "$local_sha" --not "$remote_sha" --remotes=origin 2>/dev/null)"
   fi
   [ -n "$range_list" ] || continue
 
