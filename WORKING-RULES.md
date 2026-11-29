@@ -27,3 +27,10 @@ Never do any of these without an explicit request or a clear yes:
 Editing existing files inside an approved task is fine. Invoking a command whose job is to commit
 (`/improve`, `/labos-maintenance`) is itself the request. Approval covers that one action and does
 not carry to the next.
+
+## 4. Update the architecture doc in the same PR
+In a repo with an architecture reference (`project-os/engineering/architecture.md`), a PR that
+changes code also updates the sections that describe that code, in the same PR. The repo's
+`project-os/ops/ref-map.md` says which sections each path touches; advance the doc's
+`verified_against` and its last-checked cursor too. `/update-ref <slug>` after a merge is the
+backstop for anything missed, not the plan.
