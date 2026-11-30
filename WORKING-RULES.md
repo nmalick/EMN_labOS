@@ -34,3 +34,17 @@ changes code also updates the sections that describe that code, in the same PR. 
 `project-os/ops/ref-map.md` says which sections each path touches; advance the doc's
 `verified_against` and its last-checked cursor too. `/update-ref <slug>` after a merge is the
 backstop for anything missed, not the plan.
+
+## 5. Close a session before it is archived
+When the owner says a session is ending, or before a cloud session is archived:
+1. Pull the main branch and merge it into the working branch.
+2. List, in one table, everything that lives only in the session: uncommitted or unpushed work,
+   scratch files, unmerged branches, live artifacts that differ from the repo, and steps skipped or
+   not checked. A cloud session's files are gone once it is archived.
+3. With a yes (rule 3), commit and push what is worth keeping: code, docs, decision-log rounds, and
+   the source of every artifact published in the session, next to its doc in `project-os/`.
+4. Update the trackers: board cards, logs and decisions, and the test tracker for anything shipped.
+   Read the live artifact first, keep what other sessions added, republish, and commit the repo
+   copy so the two match.
+5. List the review artifacts that can be deleted; delete one only on the owner's yes.
+6. Open or merge a PR only as rule 3 allows.
