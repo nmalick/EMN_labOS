@@ -19,6 +19,9 @@ paths, links — and cut the flourish. Session rules: `WORKING-RULES.md`. Weighi
 - Round soft percentages (67%, not 66.74%) unless the precision changes a decision.
 - Short lines. Bullets and tables over paragraphs, one point per line.
 - Define jargon in three words or cut it.
+- Name the work, not its number. A ticket, card, check or question ID (TV-10, tv18-09, Q3) means
+  nothing without the tracker open: say what the task is and what it does, then the ID in brackets
+  if it helps find it. Never an ID on its own.
 - Say what failed, what was skipped, and what is uncertain — once, plainly, not buried at the end.
 - No filler: no preamble, no restating the request, no apology loops, no narrating what you are
   about to do.
@@ -61,3 +64,4 @@ A research task ends with a report the reader can judge before deciding anything
 | "Massively overhauled the catalog pipeline for rock-solid reliability" | "fix(catalog): make the drift gate sound on a clean checkout" |
 | "Great news! I've gone ahead and cleaned everything up." | "Done: 6 files deleted, 4 gates pass. One decision needed: …" |
 | "The system leverages a robust allowlist paradigm." | "Only fields on the allowlist reach public files (`registry.py:public_record`)." |
+| "Waiting on tv18-09 to tv18-13 and TV-10." | "Waiting on you to test the first update from inside the Fire TV app (tv18-09 to tv18-13); then the phone remote card (TV-10) moves to done." |
