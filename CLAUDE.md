@@ -11,6 +11,8 @@ everywhere.
 
 ## First, orient
 - **Check [DIRECTORY.md](DIRECTORY.md) first** for where things live.
+- **Check the connector docs before asking the owner to do a step** (`WORKING-RULES.md` rule 6):
+  `project-os/connectors/` in each project repo lists what every connector, CLI and key can do.
 
 ## Identity (non-negotiable)
 - Every commit authored `Malick Ndiaye <nmalicksn@gmail.com>`, pushed via GitHub **`nmalick`**.
