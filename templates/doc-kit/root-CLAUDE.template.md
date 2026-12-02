@@ -2,6 +2,11 @@
 
 <One-paragraph what-this-is + stack, verified.>
 
+**Connectors:** before asking the owner to do a step (deploy, set a value, look something up),
+check [`project-os/connectors/`](project-os/connectors/README.md) for a tool that does it. Do it
+yourself, or name the tool you checked and why it can't.
+<!-- Personal and PoC repos only: drop the Connectors line in a freelance (client) repo. -->
+
 **All documentation lives in [`project-os/`](project-os/DIRECTORY.md)** — start at its
 DIRECTORY and read only what the "Reference when" column points you to. The architecture
 reference (`project-os/engineering/architecture.md`) is the source of truth for stack/structure

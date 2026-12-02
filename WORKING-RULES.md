@@ -48,3 +48,12 @@ When the owner says a session is ending, or before a cloud session is archived:
    copy so the two match.
 5. List the review artifacts that can be deleted; delete one only on the owner's yes.
 6. Open or merge a PR only as rule 3 allows.
+
+## 6. Use the tools you have before asking the owner
+Before asking the owner to do a step (deploy, set a value, change a setting, look something up),
+check the connector docs, `project-os/connectors/` in `bil-app`, `safar` and `Qari`: one file per
+connector, CLI and injected key, with its account, access type, tools and limits.
+- If a tool does the step, do it yourself. Writes still need a yes (rule 3).
+- If none can, name the tool you checked and why it can't (a 403, a missing scope, not connected),
+  then ask.
+- When a tool's access turns out different from its file, update that file in all three repos.
