@@ -17,6 +17,9 @@ switch an account silently or work around it.
 A simple edit is one small, unambiguous change to an existing file. Anything else — several files,
 a new file, a rename or delete, a change to a schema, gate or config, or a request that could be
 read two ways — starts with clarifying questions, before planning or building.
+Ask them one at a time with the question tool (a decision card, or `AskUserQuestion` where the
+session has no card), each with Claude's recommended option, and wait for the answer before the next
+question. Never post a list of questions in chat.
 
 ## 3. Confirm before git, new files, or publishing
 Never do any of these without an explicit request or a clear yes:
