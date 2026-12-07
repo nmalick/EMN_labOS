@@ -6,7 +6,7 @@ On-demand map of the umbrella. Load this when you need to know where something l
 | Path | Purpose |
 |---|---|
 | `CLAUDE.md` | Lean root context (loads every session — and as the auto-loaded ancestor of every project repo under this directory) |
-| `WORKING-RULES.md` · `VOICE.md` · `APPROACHES.md` | Session rules, the writing standard and how to weigh approaches, imported by `CLAUDE.md` so they load everywhere. `VOICE.md` and `APPROACHES.md` are copied into the project repos; a change to either goes to every copy (see each file) |
+| `WORKING-RULES.md` · `VOICE.md` · `APPROACHES.md` · `COPY.md` | Session rules, the writing standard, how to weigh approaches and how to write product copy, imported by `CLAUDE.md` so they load everywhere. `VOICE.md`, `APPROACHES.md` and `COPY.md` are copied into the project repos; a change to any of them goes to every copy (see each file) |
 | `DIRECTORY.md` | This index |
 | `README.md` | **Generated** catalog table (do not hand-edit) |
 | `docs/` | **Generated** public pages: `index.html` (catalog) · `ai-ops.html` (AI-operations showcase) · `projects-corpus.json` (machine-readable records + doc index) |
