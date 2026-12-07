@@ -64,5 +64,6 @@ connector, CLI and injected key, with its account, access type, tools and limits
 ## 7. Review artifacts go one item at a time
 Any artifact built for the owner to review (a change, a design, copy, a set of proposals) presents
 the items one by one, with next and back. Each item has **Approve / Change / Deny** and a notes box,
-and the page shows how many are answered. Answers save with the artifact so the next session reads
+and the page shows how many are answered. An item with several options (A, B, C) shows them
+with a picker, then Approve / Change / Deny. Answers save with the artifact so the next session reads
 them. Owner rule, 2026-12-07.
