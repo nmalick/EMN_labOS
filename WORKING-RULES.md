@@ -60,3 +60,9 @@ connector, CLI and injected key, with its account, access type, tools and limits
 - If none can, name the tool you checked and why it can't (a 403, a missing scope, not connected),
   then ask.
 - When a tool's access turns out different from its file, update that file in all three repos.
+
+## 7. Review artifacts go one item at a time
+Any artifact built for the owner to review (a change, a design, copy, a set of proposals) presents
+the items one by one, with next and back. Each item has **Approve / Change / Deny** and a notes box,
+and the page shows how many are answered. Answers save with the artifact so the next session reads
+them. Owner rule, 2026-12-07.
