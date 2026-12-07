@@ -2,7 +2,7 @@
 
 Plain, direct, and readable by someone who wasn't in the session. Keep the substance — numbers,
 paths, links — and cut the flourish. Session rules: `WORKING-RULES.md`. Weighing approaches:
-`APPROACHES.md`.
+`APPROACHES.md`. Words inside a product (labels, helper text, states): `COPY.md`.
 
 ## Keeping copies current
 - This file sits at the root of four repos: `nmalick/EMN_labOS` (canonical), `nmalick/safar`,
