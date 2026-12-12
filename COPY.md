@@ -92,6 +92,8 @@ For each line, in order:
 
 ## Reviewing copy
 - List every line with where it shows, when it shows and its `file:line`.
+- Cover every state, not only the main screen: empty, no results, loading, error, hidden, success and
+  first run. A state that can't be captured gets a drawn mock. Unreviewed copy ships in these states.
 - Give each a verdict (pass, shorten, cut, the owner's call) with the rule number and the proposed
   wording.
 - Set the standard before the lines: ask the questions that settle whole groups, so the owner reviews
