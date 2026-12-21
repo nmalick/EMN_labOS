@@ -4,7 +4,7 @@ collect-local-registry — assemble the gitignored registry.local/ from cloned p
 
 Each PRIVATE project repo carries its own entry at project-os/registry-entry.md. This script
 copies those into registry.local/<slug>.md, so private project metadata lives with the project
-and never sits in the world-readable umbrella.
+and never sits in the umbrella's tracked registry.
 
 Public projects are NOT collected: their entries stay tracked in registry/, which is what CI
 reads. An entry that is publication-eligible is therefore an error here, not a silent copy —

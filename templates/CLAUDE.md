@@ -14,6 +14,6 @@ the umbrella.
 - **Keep the frontmatter spec and the gate in step.** `doc-kit/frontmatter-spec.md` documents what
   `scripts/check-freshness.py` actually enforces, sentinels included. A field the gate ignores is
   documentation, not a contract — say which it is.
-- **`doc-kit/ci-baseline.yml` fetches the canonical freshness script** from the umbrella instead of
-  vendoring a copy. Don't turn it back into a copy: copies rot apart silently, and no project had
-  the vendored path this template used to assume.
+- **`doc-kit/ci-baseline.yml` has no doc-freshness job.** The umbrella is private, so project CI
+  cannot download `scripts/check-freshness.py`; `/labos-maintenance` runs it over every project
+  instead. Don't vendor a copy into a project: copies rot apart silently.

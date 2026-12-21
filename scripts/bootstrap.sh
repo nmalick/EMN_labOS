@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # EMN_labOS — bootstrap: stand up the full personal environment on a fresh machine.
 #
-#   bash <(curl -fsSL https://raw.githubusercontent.com/nmalick/EMN_labOS/main/scripts/bootstrap.sh)
+#   gh auth login --web && gh repo clone nmalick/EMN_labOS ~/EMN_labOS && bash ~/EMN_labOS/scripts/bootstrap.sh
+#
+# Needs git and gh installed first: the umbrella is private, so nothing can be fetched signed out.
 #
 # Idempotent: clones are pulled/skipped if present; ~/.claude is backed up before any restore.
 #
-# Two repos, by design. The PUBLIC umbrella holds the OS and the rules. The PRIVATE config repo
-# (nmalick/labos-config) holds the machine-local data that cannot be published: identities.local,
+# Two private repos, by design. The umbrella holds the OS and the rules. The config repo
+# (nmalick/labos-config) holds the machine-local data kept out of the umbrella: identities.local,
 # the private half of the ~/.claude snapshot, and the project clone list. Before Phase B those
 # files were copied between machines by hand, and a machine that missed identities.local had a
 # fail-closed identity wall — every commit blocked — plus a clone list of exactly one repo.

@@ -1,12 +1,9 @@
 name: CI baseline
-# Installed by the doc kit. Build/typecheck per stack + the deterministic docs-freshness
-# gate (runs everywhere — it is not a build check, so "Vercel already builds PRs" does not
-# exempt a repo from it).
+# Installed by the doc kit. Build/typecheck per stack. Doc freshness is not checked here:
+# the umbrella is private, so `/labos-maintenance` runs that gate over every project from there.
 on:
   pull_request:
   workflow_dispatch:
-  schedule:
-    - cron: "0 9 * * 1"   # weekly freshness sweep
 permissions:
   contents: read
 jobs:
@@ -19,14 +16,3 @@ jobs:
         run: |
           # REPLACE with the repo's VERIFY_CMD from project-os/ops/verify.md
           echo "configure me: see project-os/ops/verify.md"
-  docs-freshness:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
-      - name: Doc freshness (TTL / citation rot / stale base)
-        # The umbrella's script is canonical and the umbrella is public: fetch it instead of
-        # vendoring a copy per repo, or the copies rot apart silently.
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/nmalick/EMN_labOS/main/scripts/check-freshness.py -o /tmp/check-freshness.py
-          python3 /tmp/check-freshness.py --root project-os --repo .

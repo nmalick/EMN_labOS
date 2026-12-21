@@ -1,7 +1,7 @@
 # hooks/ — the identity wall
 
 Two git hooks, installed machine-wide through `core.hooksPath` rather than per repo, so they cover
-every repository on this machine. The logic here is public; the identifiers it matches live in
+every repository on this machine. The logic is tracked here; the identifiers it matches live in
 `identities.local`, which is gitignored and never committed from this repo.
 
 | Hook | Runs on | Checks |
@@ -39,7 +39,7 @@ If that repo is unavailable, the file is plain shell assignments and can be rebu
 | `WORK_MATCH_RE` | Matches a remote URL or checkout path belonging to the work profile |
 | `SECRET_RE_COMMON` · `PERSONAL_EXTRA_RE` | Secret-shaped content patterns; the personal profile adds the second |
 | `LABOS_ROOT_RE` | Matches this repo, so the public-surface token scan runs only here |
-| `LABOS_COMMIT_TOKENS` | Identifiers that must never reach a tracked file in this public repo |
+| `LABOS_COMMIT_TOKENS` | Identifiers that must never reach a tracked file in this repo |
 | `SNAPSHOT_WORK_TOKENS` · `SNAPSHOT_CLIENT_TOKENS` · `SNAPSHOT_WORK_PLUGINS` | Routing lists for `scripts/snapshot.sh`: which files and plugins stay in the private half |
 | `WORK_DIR_GLOB` | The work projects directory. `scripts/personal-init.sh` turns it into a read-deny rule in the gitignored `.claude/settings.local.json` |
 | `CONFIG_REPO_RE` | Matches the private config repo — the one place allowed to carry this file in git. The hooks exempt it from the filename rule and the secret scan, and the author check still runs there |

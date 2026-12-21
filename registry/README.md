@@ -10,8 +10,8 @@ strings.
 ## Where an entry lives
 | Folder | Tracked | For |
 |---|---|---|
-| `registry/` | Yes, public | Projects that are catalogued, or ready to be |
-| `registry.local/` | No, gitignored | Private projects. `registry/` is world-readable, so an entry there describes the project — name, summary, stack, repo URL — even when `visibility: private` keeps it out of every generated surface |
+| `registry/` | Yes | Projects that are catalogued, or ready to be |
+| `registry.local/` | No, gitignored | Private projects. `registry/` feeds the public catalog and was public until 2026-12, so an entry there describes the project — name, summary, stack, repo URL — even when `visibility: private` keeps it out of every generated surface |
 
 A `registry.local/` entry that would publish is a validation error. CI never sees that folder, so
 publishing from it would pass `--check` locally and fail in CI. Move the file into `registry/`
@@ -72,7 +72,7 @@ identifier-free and never generated from hook or config source.
 The project clone list is **not generated and not in this repo**. It is `clone-list.tsv` in the
 private config repo (`nmalick/labos-config`), hand-maintained, and read by `bootstrap.sh` as
 inert data. `manifest.sh`, `manifest.local.sh` and `gen_manifest.py` were retired with it
-(2026-09): a tracked public manifest could only ever list the one public repo, so a fresh
+(2026-09): a manifest tracked in the then-public umbrella could only ever list the one public repo, so a fresh
 machine cloned one repo out of six.
 
 Hand-maintaining a list drops the generator's guarantee that it matches this folder, so
@@ -87,7 +87,7 @@ project retired. Adding a registry entry is not enough — nothing propagates it
 `repo_url` matches this repo's own remote, and flags the umbrella as EXTRA if it ever appears in
 the list, so bootstrap never clones the umbrella into a bucket folder.
 
-**Repo URLs in this folder are not secret.** A tracked entry carries its `repo_url` whether or not
+**Treat repo URLs in this folder as known.** This repo was public until 2026-12. A tracked entry carries its `repo_url` whether or not
 the repo is public, so a private repo's URL is readable here; `repo_public` controls only whether
 a repo link reaches the generated surfaces. Cloning still requires authentication. Private
 *projects* avoid the exposure entirely by living in `registry.local/`.

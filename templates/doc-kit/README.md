@@ -36,7 +36,7 @@ Empty folders ship a stub README carrying an **honest negative assertion with ev
 skipping them as untracked.
 
 `registry-entry.md` exists only in **private** projects: the umbrella's `registry/` is
-world-readable, so a private project's entry lives with the project and the umbrella assembles
+tracked and feeds the public catalog, so a private project's entry lives with the project and the umbrella assembles
 the gitignored `registry.local/` from the clones (`scripts/collect-local-registry.py`). Public
 projects keep their entry in the umbrella's tracked `registry/` — that is what CI reads.
 

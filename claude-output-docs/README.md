@@ -19,6 +19,6 @@ Records are immutable. A history doc's claims were true when it was written, so 
 `sources: git-history`, an `n/a` verification base and a long TTL instead of asking to be
 re-verified every year.
 
-This is a public repo. Only sanitized, written-from-scratch material lands here — never redacted
+Write as if this repo were public: it was until 2026-12, and copies may exist. Only sanitized, written-from-scratch material lands here — never redacted
 copies of private material, and no work-org, employer or client identifiers. The commit-time token
 scan is a backstop, not the rule.

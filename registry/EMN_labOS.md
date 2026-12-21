@@ -5,11 +5,11 @@ bucket: personal
 visibility: public
 status: active
 showcase: true
-live_url: https://nmalick.github.io/EMN_labOS/
+live_url: https://projects.emnlabs.io
 repo_url: https://github.com/nmalick/EMN_labOS
-repo_public: true
+repo_public: false
 stack: Python, Bash, GitHub Actions
-summary: The umbrella OS itself — registry-driven public catalog, identity-wall git hooks, and one-command machine replication.
+summary: The umbrella OS itself — registry-driven project catalog, identity-wall git hooks, and one-command machine replication.
 ---
 
 This repo, catalogued like any other project: it is the showcase artifact, not just the thing that

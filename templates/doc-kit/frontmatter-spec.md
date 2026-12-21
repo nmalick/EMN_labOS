@@ -20,8 +20,8 @@ related:                     # comma-joined paths
 ```
 
 ## What the gate enforces
-`scripts/check-freshness.py` in the umbrella is canonical — the CI baseline fetches it rather than
-vendoring a copy. It reads four fields and reports:
+`scripts/check-freshness.py` in the umbrella is canonical. `/labos-maintenance` runs it
+over every project; project CI does not, and no project vendors a copy. It reads four fields and reports:
 
 | Finding | Cause | Fix |
 |---|---|---|
