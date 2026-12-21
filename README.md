@@ -2,15 +2,15 @@
 
 # EMN_labOS
 
-**The lab operating system**: a public umbrella for Malick Ndiaye's private projects — part machine OS (identity separation, replication, config hygiene), part showcase (project inventory + the AI-operations architecture itself). Projects live as private repos; this repo publishes only registry-gated metadata and the OS tooling.
+**The lab operating system**: a private umbrella for Malick Ndiaye's private projects — part machine OS (identity separation, replication, config hygiene), part showcase (project inventory + the AI-operations architecture itself). Projects live as private repos; only registry-gated metadata is published, at https://projects.emnlabs.io.
 
-_Catalog as of the latest registry change: 2026-10-25_
+_Catalog as of the latest registry change: 2026-12-21_
 
 ## Projects
 
 | Project | Bucket | Status | Summary | Stack | Links |
 |---|---|---|---|---|---|
-| EMN_labOS | personal | active | The umbrella OS itself — registry-driven public catalog, identity-wall git hooks, and one-command machine replication. | Python, Bash, GitHub Actions | [live](https://nmalick.github.io/EMN_labOS/), [repo](https://github.com/nmalick/EMN_labOS) |
+| EMN_labOS | personal | active | The umbrella OS itself — registry-driven project catalog, identity-wall git hooks, and one-command machine replication. | Python, Bash, GitHub Actions | [live](https://projects.emnlabs.io) |
 | Qari | personal | active | Tajweed learning app for Quran recitation — guided lessons, practice, AI-assisted reading. | Flutter, Dart, sqflite, HuggingFace | in development |
 | AR Character | poc | poc | An animated character composited into your surroundings through the phone camera — three modes, no build step. | three.js, WebXR, vanilla JavaScript, Vercel | [live](https://archaracter.emnlabs.io) |
 | Art is Everywear | freelance | live | Storefront for original artwork and small-batch apparel — made-to-order requests with a Firebase-backed catalog and admin. | Next.js, TypeScript, Tailwind, Firebase, Vercel | [live](https://aubreyorlando.art) |

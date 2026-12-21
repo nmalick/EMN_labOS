@@ -11,7 +11,7 @@ mechanical evidence that a change to the generators, the gates or the wall still
 
 ## Rules
 - **Synthetic identifiers only.** Fixtures use `example.test` addresses and invented token strings.
-  Never put a real identifier in a test — these files are tracked in a public repo, and the
+  Never put a real identifier in a test — this repo was public until 2026-12, and the
   pre-commit scan would block the commit anyway.
 - **Fixtures set `core.hooksPath` to a temp directory.** This machine installs the identity hooks
   globally, so a fixture repo inherits them and its commits are blocked by the author check unless

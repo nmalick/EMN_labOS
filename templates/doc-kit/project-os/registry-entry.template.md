@@ -17,8 +17,9 @@ docs_verified: <YYYY-MM-DD>
 <One or two lines of context: what stage the project is at, what the PoC covers.>
 
 ## Why this file is here, not in the umbrella
-The umbrella's `registry/` is world-readable, so an entry there would expose this project's name,
-summary and repo URL whatever `visibility` says. A **private** project's entry therefore lives
+The umbrella's `registry/` is tracked and feeds the public catalog, and it was public until
+2026-12. An entry there records this project's name, summary and repo URL whatever `visibility`
+says. A **private** project's entry therefore lives
 with the project, and `scripts/collect-local-registry.py` in the umbrella copies it into the
 gitignored `registry.local/`.
 

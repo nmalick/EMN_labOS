@@ -4,7 +4,7 @@ Hand-written work products: plans, reference playbooks, and records of completed
 is the one generated file.
 
 ## Rules
-- **This is a public repo.** Only sanitized, written-from-scratch material: no work-org, employer or
+- **Write as if this repo were public.** It was until 2026-12, and copies may exist. Only sanitized, written-from-scratch material: no work-org, employer or
   client identifiers, and never a redacted copy of private material. The commit-time token scan is a
   backstop, not the rule.
 - **Every doc carries doc-kit frontmatter** (`templates/doc-kit/frontmatter-spec.md`), so the

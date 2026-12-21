@@ -27,9 +27,8 @@ python3 scripts/catalog_sync.py --check
 - **Publication gate (default-deny):** `visibility ∈ {public, anonymized}` AND (`live_url`
   non-empty OR `repo_public: true` OR `showcase: true`) — `is_public()` in
   `scripts/lib/registry.py`.
-- `showcase: true` alone publishes, so clearing `live_url` does **not** unpublish a project. This
-  repo is public and the registry file itself is world-readable, so a full delist means deleting
-  the entry, not setting `visibility: private`.
+- `showcase: true` alone publishes, so clearing `live_url` does **not** unpublish a project. A
+  full delist means deleting the entry or setting `visibility: private`.
 - **Kit pointers** (`registry/<slug>-index.md` body, corpus `doc_index`) come from each project's
   gitignored `project-os/`. Run from the primary checkout to refresh them. In a worktree or in CI
   those folders are absent and the committed content is carried forward — the summary tags such

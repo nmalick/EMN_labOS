@@ -19,7 +19,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REG = os.path.join(ROOT, "registry")
-# Private projects: the tracked registry/ is world-readable, so an entry there describes the
+# Private projects: the tracked registry/ feeds the public catalog; an entry there describes the
 # project even when visibility keeps it out of every generated surface. Entries for private
 # projects live in registry.local/ (gitignored) and can never reach a public surface. (2026-09)
 REG_LOCAL = os.path.join(ROOT, "registry.local")

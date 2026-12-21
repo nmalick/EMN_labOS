@@ -3,15 +3,15 @@ source — that would republish machine internals. Keep it descriptive and ident
 
 # AI-ops architecture notes (hand-authored)
 
-This repo is the exhibit: a one-person "lab OS" where AI tooling runs the operating layer. One
-registry file per project drives every public page through a single allowlist gate. The default
-is deny — a project appears only when it is marked public and deliberately listed — so private
-work cannot leak through prose someone forgot to update.
+This is a one-person "lab OS" where AI tooling runs the operating layer. One registry file per
+project drives every public page through a single allowlist gate. The default is deny — a project
+appears only when it is marked public and deliberately listed — so private work cannot leak
+through prose someone forgot to update.
 
 Two git identities share one machine, kept apart by layers that each fail closed. Git picks the
 author by directory. Commit and push hooks check that author, the active GitHub account, and the
-staged content for anything secret-shaped. The hook logic is public here; the identifiers it
-matches sit in a machine-local file the hooks refuse to commit.
+staged content for anything secret-shaped. The identifiers the hooks match sit in a machine-local
+file they refuse to commit.
 
 Documentation is a build artifact with provenance. Each project repo carries a project-os folder
 whose docs cite file and line, carry a verification date and a TTL, and are checked by a separate

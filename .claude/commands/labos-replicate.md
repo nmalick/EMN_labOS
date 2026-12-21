@@ -11,7 +11,7 @@ Rebuild the labOS environment on a new machine, or refresh what the private conf
 ## Two repos
 | Repo | Visibility | Holds |
 |---|---|---|
-| `nmalick/EMN_labOS` | public | the OS: scripts, hooks logic, registry, rules |
+| `nmalick/EMN_labOS` | private | the OS: scripts, hooks logic, registry, rules |
 | `nmalick/labos-config` | private | `identities.local`, the private half of the `~/.claude` snapshot, `clone-list.tsv` |
 
 Nothing machine-local is copied by hand any more. Before this split, a new machine that missed
@@ -19,8 +19,9 @@ Nothing machine-local is copied by hand any more. Before this split, a new machi
 repo out of six, because the tracked manifest could only list public ones.
 
 ## On a fresh machine
+Install `git` and `gh` first (Mac: `brew install gh`; Windows: `winget install GitHub.cli`), then:
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/nmalick/EMN_labOS/main/scripts/bootstrap.sh)
+gh auth login --web && gh repo clone nmalick/EMN_labOS ~/EMN_labOS && bash ~/EMN_labOS/scripts/bootstrap.sh
 ```
 It authenticates `gh` as `nmalick`, clones `~/EMN_labOS`, sets the git identity and
 `core.hooksPath`, clones the private config repo to `~/.labos-config` and restores

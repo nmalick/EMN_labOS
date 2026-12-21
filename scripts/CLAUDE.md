@@ -10,10 +10,10 @@ generators own every public surface. Edits prompt for approval (the `ask` rule i
 | `catalog_sync.py` | `/catalog-sync`, CI, `/labos-maintenance` | Generates README, `docs/`, index files. `--check` is the drift gate |
 | `lib/registry.py` | Every generator and the tests | Frontmatter parsing, the publication gate, validation |
 | `check-tracked.sh` | CI, `/labos-maintenance` | Trips when the deny-all `.gitignore` swallows a top-level path |
-| `check-freshness.py` | CI, `/labos-maintenance`, project CI via the doc-kit template | TTL expiry, citation rot, stale or missing verification base |
+| `check-freshness.py` | This repo's CI, and `/labos-maintenance` for every project | TTL expiry, citation rot, stale or missing verification base |
 | `snapshot.sh` | `/labos-replicate`, before committing config | Curated `~/.claude` → `home-claude/` and `home-claude.local/` |
 | `personal-init.sh` | Every session, and bootstrap | Account checks, plus the machine-local work-folder guard |
-| `bootstrap.sh` | A fresh machine, via curl | Clone, identity wall, config repo, projects, `~/.claude` restore |
+| `bootstrap.sh` | A fresh machine, after `gh` sign-in and clone | Clone, identity wall, config repo, projects, `~/.claude` restore |
 | `gen_roster.py` | CI, `/labos-maintenance` | Generates `claude-output-docs/roster.md` from `.claude/`. `--check` is the drift gate |
 | `labos-config.sh` | `/labos-replicate`, bootstrap | The private config repo: `clone` · `restore` · `push` · `status` |
 | `check_clone_list.py` | `/labos-replicate` | Reports drift between `clone-list.tsv` and the registry. Not a CI gate — CI never sees the private repo |
@@ -36,8 +36,8 @@ generators own every public surface. Edits prompt for approval (the `ask` rule i
 - **Two folders cannot hold their own docs, so they are documented here.** `home-claude/` is wiped
   and re-synthesised by `snapshot.sh`, and `bootstrap.sh` restores a `CLAUDE.md` found there as the
   machine's global `~/.claude/CLAUDE.md` — so a note placed there is either deleted or applied to
-  every session on the machine, work included. `docs/` is published to the public web by GitHub
-  Pages, so anything in it is served at `nmalick.github.io/EMN_labOS/`. Both are generated output:
+  every session on the machine, work included. `docs/` is published to the public web by Vercel,
+  so anything in it is served at `projects.emnlabs.io`. Both are generated output:
   document them beside the generator, never inside the folder.
 - **After changing anything here**, run all four gates: `catalog_sync.py --check`,
   `gen_roster.py --check`, `tests/test_default_deny.py`, `tests/test_freshness.py`,

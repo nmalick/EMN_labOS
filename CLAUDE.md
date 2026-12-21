@@ -1,6 +1,6 @@
 # EMN_labOS — root context
 
-Personal umbrella OS for Malick Ndiaye's projects. This public repo holds **only** OS files;
+Personal umbrella OS for Malick Ndiaye's projects. This private repo holds **only** OS files;
 the actual project folders live here on disk but are **never tracked** (deny-all `.gitignore`).
 This file also loads in every project session under the buckets, so it stays to rules that apply
 everywhere.

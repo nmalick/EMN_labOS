@@ -7,8 +7,8 @@ here is hand-edited except the entries themselves and `ai-ops-prose.md`.
 - **Every `.md` here is parsed as a project entry**, except `README.md`, `CLAUDE.md`,
   `ai-ops-prose.md` and `*-index.md`. A stray file fails `catalog_sync` and `check_clone_list` with
   a non-zero exit, which turns CI red. Put notes in `README.md`, not in a new file.
-- **Private projects go in `registry.local/`** (gitignored), never here. This folder is
-  world-readable, so an entry describes the project — name, summary, stack, repo URL — even when
+- **Private projects go in `registry.local/`** (gitignored), never here. This folder feeds
+  the public catalog, so an entry describes the project — name, summary, stack, repo URL — even when
   `visibility: private` keeps it out of the generated surfaces. An entry in `registry.local/` that
   would publish is a validation error.
 - **`registry.local/` is assembled, not hand-edited.** Each private project repo carries its own

@@ -2,14 +2,14 @@
 
 On-demand map of the umbrella. Load this when you need to know where something lives.
 
-## OS files (tracked, public)
+## OS files (tracked)
 | Path | Purpose |
 |---|---|
 | `CLAUDE.md` | Lean root context (loads every session — and as the auto-loaded ancestor of every project repo under this directory) |
 | `WORKING-RULES.md` · `VOICE.md` · `APPROACHES.md` · `COPY.md` | Session rules, the writing standard, how to weigh approaches and how to write product copy, imported by `CLAUDE.md` so they load everywhere. `VOICE.md`, `APPROACHES.md` and `COPY.md` are copied into the project repos; a change to any of them goes to every copy (see each file) |
 | `DIRECTORY.md` | This index |
 | `README.md` | **Generated** catalog table (do not hand-edit) |
-| `docs/` | **Generated** public pages: `index.html` (catalog) · `ai-ops.html` (AI-operations showcase) · `projects-corpus.json` (machine-readable records + doc index) |
+| `docs/` | **Generated** public pages: `index.html` (catalog) · `ai-ops.html` (AI-operations showcase) · `projects-corpus.json` (machine-readable records + doc index). Served at `projects.emnlabs.io` by a Vercel project whose Root Directory is `docs` |
 | `.gitignore` | Deny-all + allowlist (linchpin of public/private separation). `scripts/check-tracked.sh` trips on silent swallows |
 | `.labos-allow` | Path allowlist for the public-repo token scan in `hooks/pre-commit` (reviewer-gated changes) |
 | `hooks/` | `pre-commit` + `pre-push` identity guards (logic public; identifiers in gitignored `hooks/identities.local`) |
@@ -45,7 +45,7 @@ machine-local `CONFIG_REPO_RE`); the author check still runs there.
 | Command | Purpose |
 |---|---|
 | `/personal-init` | Switch gh→personal, enforce git identity/hooks (fail-closed on a broken hooksPath), report vercel/npm + connector group. Run each session. |
-| `/labos-replicate` | Fresh-machine bootstrap (curl one-liner) + snapshot/manifest maintenance. |
+| `/labos-replicate` | Fresh-machine bootstrap (sign in with `gh`, clone, run) + snapshot/manifest maintenance. |
 | `/catalog-sync` | Regenerate every public surface from `registry/` (default-deny; `--check` = drift gate). |
 | `scripts/labos-config.sh` | The private config repo, both directions. Not a slash command — run it directly. |
 
