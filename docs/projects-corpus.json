@@ -121,6 +121,29 @@
     }
   },
   {
+    "name": "Eutou Khale Yi",
+    "slug": "eutoukhaleyi",
+    "bucket": "poc",
+    "status": "poc",
+    "stack": [
+      "HTML",
+      "CSS",
+      "vanilla JavaScript",
+      "Vercel"
+    ],
+    "live_url": "https://eutoukhaleyi.emnlabs.io",
+    "summary": "Picture and sound games for children aged 2 to 5, in English, French and Wolof.",
+    "highlights": [
+      "A color matching game and a sound guessing game",
+      "three themes in each",
+      "made for phones and tablets"
+    ],
+    "doc_index": {
+      "has_kit": true,
+      "cursor": "**Repo**: nmalick/EutouKhaleYi \u00b7 **Last commit checked**: `a0a1f46` (2026-12-28) \u00b7 **Last updated**: 2026-12-28"
+    }
+  },
+  {
     "name": "FitCheck",
     "slug": "fitcheck",
     "bucket": "poc",
