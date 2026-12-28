@@ -154,7 +154,7 @@
       "Python",
       "Vercel"
     ],
-    "live_url": "https://fitcheck-puce.vercel.app",
+    "live_url": "https://fitcheck.emnlabs.io",
     "summary": "A 3D form that shows which body measurements a tailor needs and how to take each one, with a recap to save.",
     "highlights": [
       "Men's and women's bodies",
@@ -163,7 +163,7 @@
     ],
     "doc_index": {
       "has_kit": true,
-      "cursor": "**Repo**: nmalick/FitCheck \u00b7 **Last commit checked**: `7c97c45` (2026-12-28) \u00b7 **Last updated**: 2026-12-28"
+      "cursor": "**Repo**: nmalick/FitCheck \u00b7 **Last commit checked**: `6e5adab` (2026-12-28) \u00b7 **Last updated**: 2026-12-28"
     }
   },
   {
