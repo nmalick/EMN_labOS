@@ -54,7 +54,7 @@ machine-local `CONFIG_REPO_RE`); the author check still runs there.
 |---|---|
 | `personal-projects/` | Qari, qari-assets, emnlabs_site, soxla |
 | `freelance-projects/` | art_is_everywear |
-| `pocs/` | bil-app, safar, ar-character, minesweeper |
+| `pocs/` | bil-app, safar, ar-character, minesweeper, fitcheck |
 
 Each project's documentation lives in its own repo under `project-os/` — the generated
 `registry/<slug>-index.md` pointer indexes route into them from here.

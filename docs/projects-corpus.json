@@ -121,6 +121,29 @@
     }
   },
   {
+    "name": "FitCheck",
+    "slug": "fitcheck",
+    "bucket": "poc",
+    "status": "poc",
+    "stack": [
+      "three.js",
+      "vanilla JavaScript",
+      "Python",
+      "Vercel"
+    ],
+    "live_url": "https://fitcheck-puce.vercel.app",
+    "summary": "A 3D form that shows which body measurements a tailor needs and how to take each one, with a recap to save.",
+    "highlights": [
+      "Men's and women's bodies",
+      "seven garments from suits to boubous",
+      "nothing sent or stored outside the browser"
+    ],
+    "doc_index": {
+      "has_kit": true,
+      "cursor": "**Repo**: nmalick/FitCheck \u00b7 **Last commit checked**: `7c97c45` (2026-12-28) \u00b7 **Last updated**: 2026-12-28"
+    }
+  },
+  {
     "name": "Minesweeper",
     "slug": "minesweeper",
     "bucket": "poc",
