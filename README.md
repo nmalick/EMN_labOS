@@ -16,7 +16,7 @@ _Catalog as of the latest registry change: 2026-12-28_
 | Art is Everywear | freelance | live | Storefront for original artwork and small-batch apparel — made-to-order requests with a Firebase-backed catalog and admin. | Next.js, TypeScript, Tailwind, Firebase, Vercel | [live](https://aubreyorlando.art) |
 | bil-app | poc | poc | Proof-of-concept app (mobile client + backend). | React Native, Expo, Node.js, TypeScript | in development |
 | EMN Labs | personal | live | Personal portfolio and EMN Labs showcase site. | React, Vite, Firebase, Vercel | [live](https://emnlabs.io) |
-| FitCheck | poc | poc | A 3D form that shows which body measurements a tailor needs and how to take each one, with a recap to save. | three.js, vanilla JavaScript, Python, Vercel | [live](https://fitcheck-puce.vercel.app) |
+| FitCheck | poc | poc | A 3D form that shows which body measurements a tailor needs and how to take each one, with a recap to save. | three.js, vanilla JavaScript, Python, Vercel | [live](https://fitcheck.emnlabs.io) |
 | Minesweeper | poc | live | Classic Minesweeper as one self-contained page — no build step, no dependencies. | HTML, CSS, vanilla JavaScript, Vercel | [live](https://minesweeper.emnlabs.io) |
 | qari-assets | personal | support | Quranic fonts and Tajweed typesetting assets consumed by the Qari app. | Fonts, Python | [repo](https://github.com/nmalick/qari-assets) |
 | SOXLA | personal | active | Marketplace connecting informal-sector pros in Senegal and the diaspora with customers; coming-soon site with a pro and customer waitlist. | Next.js, TypeScript, Tailwind CSS, Vercel Blob, Vercel | [live](https://soxla.io) |

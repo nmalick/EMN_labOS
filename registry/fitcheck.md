@@ -4,7 +4,7 @@ slug: fitcheck
 bucket: poc
 visibility: public
 status: poc
-live_url: https://fitcheck-puce.vercel.app
+live_url: https://fitcheck.emnlabs.io
 repo_url: https://github.com/nmalick/FitCheck
 repo_public: false
 stack: three.js, vanilla JavaScript, Python, Vercel
@@ -14,5 +14,5 @@ docs_status: baselined
 docs_verified: 2026-12-28
 ---
 
-POC. The code repo stays private (`repo_public: false`). Height and weight checks, photo upload and
-the live camera are planned.
+POC. The code repo stays private (`repo_public: false`). Measures by tape, three photos or live
+camera. Photo measuring has not been tested on real people yet.
